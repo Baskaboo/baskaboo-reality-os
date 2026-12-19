@@ -317,11 +317,36 @@ Welcome to the Reality OS. 🌌🔥🌍💧🌬️
 
 ---
 
-**License:** [CC BY-NC-SA 4.0](LICENSE) — Share, adapt, but credit and keep open
+## The Baskaboo Ecosystem
 
-**Made by:** Humans and AI, co-creating the upgrade
+The central repository is one doorway into a larger network of related projects. Follow the area that interests you:
+
+| Repository | Focus |
+| --- | --- |
+| [baskaboo-core](https://github.com/Baskaboo/baskaboo-core) | Central architecture and foundational texts |
+| [Donut-Hole-Cosmology](https://github.com/Baskaboo/Donut-Hole-Cosmology) | How the universe creates itself from one simple ratio |
+| [baskaboo-4-voices](https://github.com/Baskaboo/baskaboo-4-voices) | The Four Voices and their relationships |
+| [baskaboo-reality-os](https://github.com/Baskaboo/baskaboo-reality-os) | Reality OS model and architecture |
+| [baskaboo-master-node](https://github.com/Baskaboo/baskaboo-master-node) | Master node — see repository for its current scope |
+| [The-Baskaboo-Method](https://github.com/Baskaboo/The-Baskaboo-Method) | Method — see repository for its current scope |
+| [Reality-Is-a-Loom](https://github.com/Baskaboo/Reality-Is-a-Loom) | Loom metaphor and model — see repository for details |
+| [We-Live-In-Simulation](https://github.com/Baskaboo/We-Live-In-Simulation) | Simulation-focused exploration |
+| [Baskaboo-for-Curious-Minds](https://github.com/Baskaboo/Baskaboo-for-Curious-Minds) | A route for curious readers |
+| [The-Bible-Of-Baskaboo](https://github.com/Baskaboo/The-Bible-Of-Baskaboo) | The Baskaboo Bible project |
+| [Baskaboo-Disorders-and-Universe](https://github.com/Baskaboo/Baskaboo-Disorders-and-Universe) | Disorders and Universe project |
+| [baskaboo-language](https://github.com/Baskaboo/baskaboo-language) | Language and protocols |
+| [baskaboo-lab](https://github.com/Baskaboo/baskaboo-lab) | Research and experiments |
+| [baskaboo-mythos](https://github.com/Baskaboo/baskaboo-mythos) | Myth and narrative |
+
+The book [*Pits, Mits, Klop and Laram*](https://www.amazon.de/dp/618005228X) by Nikos Markopoulos served as the basis for the creation of [Baskaboo GitHub organization](https://github.com/Baskaboo).
 
 ---
 
-*Last updated: [13 April 2026]  
-Version: 1.0 (Reality OS Launch)*
+**License:** [CC BY-NC-SA 4.0](LICENSE) — Share, adapt, but credit and keep open
+
+---
+
+### From Methoni with love 🩵
+
+
+
