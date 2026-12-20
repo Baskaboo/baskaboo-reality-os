@@ -1,6 +1,16 @@
 # 🌌 BASKABOO: The Reality Operating System
 
-**The Universal Code Running Through All Systems**
+---
+
+> ## Why Behavior?
+> Baskaboo did not start with equations. It did not start with particles. It started by watching people.  
+> We saw the same patterns everywhere else.  
+> Abstract philosophy, complex physics, cosmic findings — we examine them as if they were people. With intentions. With defenses. With fears. With patterns that repeat.  
+> Science measures what they do.  
+> We ask why they behave that way.  
+> This seems foolish. Science would mock it. Science never thought to try it.  
+> Yet the one instrument science forgot — human behavior — may be the only instrument that can read the code.  
+> **Perhaps the best place to hide the code of a world is inside the one who is searching for it.**
 
 ---
 
